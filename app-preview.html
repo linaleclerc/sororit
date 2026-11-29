@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>SororIT, Aperçu de l'application</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet"><style>
+<link rel="stylesheet" href="poppins.css"><style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   html, body { height: 100%; }
   body { background-color: #f6f2fb; color: #211a2c; min-height: 100vh; display: flex; flex-direction: column; align-items: center; -webkit-font-smoothing: antialiased; }
@@ -15,14 +13,14 @@
   button, input, select, textarea { font: inherit; }
   a { color: inherit; }
 
-  /* ---------- Demo banner ---------- */
+  /*  Demo banner  */
   .preview-banner {
     width: 100%; background: #35215e; color: #fff; text-align: center;
     font-size: 0.82rem; padding: 9px 20px; line-height: 1.4;
   }
   .preview-banner strong { font-weight: 700; }
 
-  /* ---------- Universal nav header ---------- */
+  /*  En-tête de navigation  */
   .app-shell { width: 100%; display: flex; flex-direction: column; flex: 1; }
   header.site-header {
     width: 100%; background-color: #fffdfb; padding: 12px 24px;
@@ -47,7 +45,7 @@
   .lang-btn { font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 7px 12px; border: none; background: transparent; color: #6b6178; cursor: pointer; }
   .lang-btn.active { background: #35215e; color: #fffdfb; }
 
-  /* ---------- Desktop pass: sidebar nav on the left ---------- */
+  /*  Accès bureau : navigation sur la barre latérale à gauche  */
   @media (min-width: 901px) {
     .app-shell { flex-direction: row; align-items: flex-start; }
     header.site-header {
@@ -64,17 +62,17 @@
     main.app-main { flex: 1; min-width: 0; }
   }
 
-  /* ---------- Toast ---------- */
+
   .toast { position: fixed; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%) translateY(20px); background: #211a2c; color: #fff; padding: 12px 22px; border-radius: 100px; font-size: 0.88rem; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 210; max-width: 90vw; text-align: center; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-  /* ---------- Support (like) & report buttons ---------- */
+  /* like & report buttons  */
   .pub-btn-action.pub-support-btn svg { transition: fill .15s, stroke .15s; }
   .pub-btn-action.pub-support-btn.active { color: #c96b93; }
   .pub-btn-action.pub-support-btn.active svg { fill: #c96b93; stroke: #c96b93; }
   .pub-btn-action.pub-report-btn { margin-left: auto; }
 
-  /* ---------- Shared layout ---------- */
+  /*  Shared layout */
   main.app-main { width: 100%; display: flex; flex-direction: column; align-items: center; flex: 1; }
   .screen { width: 100%; max-width: 900px; padding: 40px 24px; display: flex; flex-direction: column; }
   .screen[hidden] { display: none; }
@@ -95,7 +93,7 @@
     border-radius: 16px; border: 1px dashed #d6c8ec; grid-column: 1 / -1;
   }
 
-  /* ===================== Accueil ===================== */
+  /*  Accueil  */
   .badge-community {
     background-color: #e4d9f5; color: #35215e; font-size: 0.75rem; font-weight: 700;
     letter-spacing: 0.06em; padding: 6px 14px; border-radius: 16px; text-transform: uppercase; margin-bottom: 20px;
@@ -149,7 +147,7 @@
   .pub-post-card .home-tags { margin-top: 4px; }
   .home-post-actions { display: flex; justify-content: flex-start; align-items: center; gap: 22px; padding-top: 12px; border-top: 1px solid #d6c8ec; }
 
-  /* ===================== Publications ===================== */
+  /*  Publications  */
   .feed-grid { display: flex; flex-direction: column; gap: 20px; }
   .pub-post-card { background: #fffdfb; border-radius: 20px; padding: 24px; border: 1px solid #d6c8ec; box-shadow: 0 4px 20px rgba(105,65,198,.03); }
   .pub-post-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; gap: 10px; }
@@ -166,7 +164,7 @@
   .pub-post-content { font-size: 0.95rem; color: #211a2c; line-height: 1.5; margin-bottom: 16px; }
   .pub-post-footer { display: flex; align-items: center; gap: 22px; border-top: 1px solid #d6c8ec; padding-top: 14px; flex-wrap: wrap; }
   .pub-btn-action { background: transparent; border: none; color: #6b6178; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: color .2s; }
-  .pub-btn-action svg { width: 17px; heighsssst: 17px; stroke-width: 2; flex-shrink: 0; }
+  .pub-btn-action svg { width: 17px; height: 17px; stroke-width: 2; flex-shrink: 0; }
   .pub-btn-action:hover, .pub-btn-action.active { color: #35215e; }
   /* Actions compactes : icônes seules (libellés conservés pour l'accessibilité), sauf « Signaler » */
   .pub-btn-action:not(.pub-report-btn) { padding: 4px; margin: -4px; }
@@ -181,7 +179,7 @@
   .back-link { background: transparent; border: none; color: #6b6178; font-size: 0.85rem; font-weight: 600; cursor: pointer; padding: 0; margin-bottom: 20px; }
   .back-link:hover { color: #35215e; }
 
-  /* ---------- Profile preview modal ---------- */
+  /*  Profile preview modal  */
   .home-author-info, .pub-author-info { cursor: pointer; }
   .home-author-info:hover .name, .pub-author-info:hover .name { text-decoration: underline; text-underline-offset: 2px; }
   .profile-modal-backdrop { position: fixed; inset: 0; background: rgba(33,26,44,.45); display: none; align-items: center; justify-content: center; z-index: 200; padding: 20px; }
@@ -195,7 +193,7 @@
   .profile-modal-bio { color: #211a2c; font-size: 0.9rem; line-height: 1.55; margin-bottom: 24px; }
   .profile-modal-msg { width: 100%; justify-content: center; }
 
-  /* ---------- Reply panel ---------- */
+  /*  Reply panel  */
   .reply-panel { width: 100%; margin-top: 14px; padding-top: 14px; border-top: 1px solid #d6c8ec; display: none; }
   .reply-panel.open { display: block; }
   .reply-visibility { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -210,7 +208,7 @@
   .reply-item { background: #f6f2fb; border-radius: 12px; padding: 10px 14px; font-size: 0.85rem; color: #211a2c; line-height: 1.45; }
   .reply-item .reply-vis-tag { display: block; font-size: 0.72rem; color: #6b6178; margin-top: 4px; }
 
-  /* ===================== Opportunités ===================== */
+  /*  Opportunités  */
   .jobs-grid { display: flex; flex-direction: column; gap: 16px; }
   .job-card { background: #fff; border-radius: 16px; padding: 20px 24px; border: 1px solid #d6c8ec; box-shadow: 0 2px 10px rgba(105,65,198,.02); display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
   .job-details { display: flex; flex-direction: column; gap: 6px; }
@@ -224,7 +222,7 @@
   .btn-apply { background: #fffdfb; color: #35215e; border: 1px solid #35215e; padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 0.85rem; cursor: pointer; text-decoration: none; transition: all .2s; }
   .btn-apply:hover { background: #e4d9f5; }
 
-  /* ===================== Événements ===================== */
+  /*  Événements  */
   .events-grid { display: flex; flex-direction: column; gap: 20px; }
   .event-card { background: #fffdfb; border-radius: 20px; padding: 24px; border: 1px solid #d6c8ec; box-shadow: 0 4px 20px rgba(105,65,198,.03); display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
   .event-date { background: #e4d9f5; border: 1px solid #e4d9f5; border-radius: 16px; padding: 16px; text-align: center; min-width: 90px; }
@@ -239,7 +237,7 @@
   .btn-register { background: #35215e; color: #fff; border: none; padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 0.85rem; cursor: pointer; transition: background .2s; text-decoration: none; }
   .btn-register:hover { background: #4b2e83; }
 
-  /* ===================== Échanges ===================== */
+  /*  Échanges  */
   .chat-container { display: grid; grid-template-columns: 260px 1fr; background: #fff; border-radius: 20px; border: 1px solid #d6c8ec; box-shadow: 0 4px 20px rgba(105,65,198,.03); min-height: 460px; overflow: hidden; }
   .chat-sidebar { border-right: 1px solid #d6c8ec; background: #f6f2fb; }
   .sidebar-header { padding: 16px; font-weight: 700; border-bottom: 1px solid #d6c8ec; color: #211a2c; font-size: 0.95rem; }
@@ -275,7 +273,7 @@
     .messages-list { max-height: none; min-height: 260px; }
   }
 
-  /* ===================== Mon Espace ===================== */
+  /*  Mon Espace  */
   .profile-card { background: #fff; border-radius: 20px; padding: 24px; border: 1px solid #d6c8ec; display: flex; gap: 20px; align-items: center; margin-bottom: 24px; flex-wrap: wrap; }
   .profile-avatar { width: 68px; height: 68px; border-radius: 50%; background: #35215e; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.7rem; font-weight: 800; flex-shrink: 0; }
   .profile-info h2 { font-size: 1.25rem; font-weight: 800; color: #211a2c; }
@@ -320,7 +318,7 @@
   .activity-row-nums svg { width: 15px; height: 15px; }
   .profile-post { cursor: pointer; }
   .profile-post-title { font-size: 0.95rem; font-weight: 600; color: #211a2c; }
-  /* ---- Mon espace : profil relooké ---- */
+  /*  Mon espace : profil  */
   .profile-hero { display: block; padding: 0; overflow: hidden; border-radius: 22px; text-align: left; }
   .profile-cover { height: 132px; background: #e4d9f5; }
   .profile-cover svg { width: 100%; height: 100%; }
@@ -400,7 +398,7 @@
   .settings-toggle { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: #211a2c; cursor: pointer; }
   .settings-toggle input { width: 18px; height: 18px; accent-color: #35215e; }
 
-  /* ===================== Publier ===================== */
+  /*  Publier  */
   .editor-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
   @media (max-width: 820px) { .editor-layout { grid-template-columns: 1fr; } }
   .editor-card { background: #fff; border-radius: 20px; padding: 26px; border: 1px solid #d6c8ec; box-shadow: 0 4px 20px rgba(105,65,198,.03); display: flex; flex-direction: column; gap: 18px; }
@@ -433,7 +431,7 @@
   .reactions-demo { display: flex; align-items: center; color: #c96b93; opacity: .8; }
   .tip-box { background-color: #e4d9f5; border: 1px solid #e4d9f5; border-radius: 16px; padding: 16px; font-size: 0.85rem; color: #4b2e83; line-height: 1.4; }
 
-  /* ===================== À propos ===================== */
+  /*  À propos  */
   .about-card { background: #fff; border-radius: 20px; padding: 32px; border: 1px solid #d6c8ec; margin-top: 4px; line-height: 1.6; }
   .about-card h2 { font-size: 1.2rem; font-weight: 700; color: #35215e; margin-top: 20px; margin-bottom: 10px; }
   .about-card h2:first-child { margin-top: 0; }
@@ -450,7 +448,7 @@
     .btn-register { width: 100%; text-align: center; }
   }
 
-  /* ---------- Mobile pass ---------- */
+  /*  Mobile pass  */
   @media (max-width: 680px) {
     .preview-banner { font-size: 0.76rem; padding: 8px 14px; }
     header.site-header { padding: 10px 14px; gap: 10px 12px; }
@@ -478,6 +476,31 @@
     .profile-modal { padding: 22px; max-width: 320px; }
     .reply-panel .reply-visibility { gap: 6px; }
   }
+  @media (prefers-color-scheme: dark) {
+  body { background:#17131f; color:#ece7f2; }
+  header.site-header, .home-post-card, .pub-post-card, .job-card, .event-card, .section-box,
+  .editor-card, .pv-post-card, .about-card, .chat-container, .chat-input-box, .profile-modal,
+  .profile-post, .profile-hero, .profile-card, .no-results { background:#211a2c; border-color:#3a2f54; }
+  .chat-sidebar, .reply-item, .stat-card, .activity-row, .event-row, .event-detail-facts div,
+  .so-col, .chip-btn, .saved-tab { background:#2c2440; border-color:#3a2f54; }
+  .filter-select, .filter-input, .input-field, .textarea-field, .chat-textarea, .reply-textarea
+    { background:#2c2440; color:#ece7f2; border-color:#3a2f54; }
+  .brand, .page-title h1, .name, .home-post-title, .home-post-content, .pub-post-content,
+  .post-more p, .job-title, .event-title, .event-row-title, .section-title, .feed-title,
+  #screen-accueil h1.home-h1, .profile-info h2, .profile-hero-main h2, .profile-post-title,
+  .form-label, .preview-title, .prev-name, .event-detail-desc, .values-list li { color:#ece7f2; }
+  .home-hero-text, .page-title p, .subtext, .meta, .company-info, .event-desc, .event-meta,
+  .about-card p, .profile-role, .profile-meta, .profile-post-excerpt, .preview-text,
+  .prev-sub, .stat-card span, .nav-item, .pub-btn-action { color:#b3a8bf; }
+  .brand .it, #screen-accueil h1.home-h1 span, .about-card h2, .event-date .day { color:#b79bf0; }
+  .nav-item:hover, .nav-item.active { background:#2c2440; color:#d3bdf7; }
+  .btn-primary, .btn-send, .btn-register, .btn-publish, .reply-send-btn, .lang-btn.active,
+  .chip-btn.active, .saved-tab.active, .msg.sent { background:#b79bf0; color:#17131f; }
+  .btn-secondary, .btn-apply, .btn-edit-profile { background:transparent; color:#d3bdf7; border-color:#b79bf0; }
+  .info-banner, .badge-community, .home-badge-post, .pub-badge-post, .home-tag, .job-tag,
+  .event-date, .skill-chip, .badge-status, .msg.received, .tag-chip, .tip-box { background:#2c2440; color:#d3bdf7; }
+  .toast { background:#ece7f2; color:#17131f; }
+}
 </style>
 </head>
 <body>
@@ -486,7 +509,7 @@
     <strong>Aperçu / maquette</strong>, Tout le contenu ci-dessous est un exemple fictif, sans compte ni donnée réelle.
   </div>
 
-  <!-- ============ Navigation universelle ============ -->
+  <!--  Navigation  -->
   <div class="app-shell">
   <header class="site-header">
     <a class="back-to-site" href="index.html" data-i18n="back_to_site">← Retour au site</a>
@@ -529,7 +552,7 @@
 
   <main class="app-main">
 
-    <!-- ============ Accueil ============ -->
+    <!--  Accueil  -->
     <section class="screen" id="screen-accueil">
       <div class="badge-community" data-i18n="badge_community">Communauté</div>
       <h1 class="home-h1">Soror<span>IT</span></h1>
@@ -596,7 +619,7 @@
       </article>
     </section>
 
-    <!-- ============ Publications ============ -->
+    <!--  Publications  -->
     <section class="screen" id="screen-publications" hidden>
       <div class="page-title">
         <h1 data-i18n="pub_title">Publications</h1>
@@ -741,13 +764,13 @@
         </article>
     </div>
 
-    <!-- ============ Détail d'une publication ============ -->
+    <!--  Détail d'une publication  -->
     <section class="screen" id="screen-post-detail" hidden>
       <button type="button" class="back-link" id="postDetailBack" data-i18n="post_detail_back">← Retour</button>
       <div id="postDetailBody"></div>
     </section>
 
-    <!-- ============ Opportunités ============ -->
+    <!--  Opportunités  -->
     <section class="screen" id="screen-opportunites" hidden>
       <div class="page-title">
         <h1 data-i18n="jobs_title">Opportunités</h1>
@@ -824,7 +847,7 @@
       </div>
     </section>
 
-    <!-- ============ Événements ============ -->
+    <!--  Événements  -->
     <section class="screen" id="screen-evenements" hidden>
       <div class="page-title">
         <h1 data-i18n="events_title">Événements</h1>
@@ -900,7 +923,7 @@
       </div>
     </section>
 
-    <!-- ============ Échanges ============ -->
+    <!--  Échanges  -->
     <section class="screen" id="screen-echanges" hidden>
       <div class="page-title">
         <h1 data-i18n="chat_title">Vos échanges</h1>
@@ -941,7 +964,7 @@
       </div>
     </section>
 
-    <!-- ============ Mon Espace ============ -->
+    <!--  Mon Espace  -->
     <section class="screen" id="screen-mon-espace" hidden>
       <div id="profilePublic">
         <div class="profile-hero">
@@ -1072,7 +1095,7 @@
       </div>
     </section>
 
-    <!-- ============ Publier ============ -->
+    <!--  Publier  -->
     <section class="screen" id="screen-publier" hidden>
       <div class="page-title">
         <h1>Exprimer sa voix</h1>
@@ -1128,7 +1151,7 @@
       </div>
     </section>
 
-    <!-- ============ À propos ============ -->
+    <!--  À propos  -->
     <section class="screen" id="screen-a-propos" hidden>
       <div class="page-title"><h1 data-i18n="about_title">À propos de sororIT</h1></div>
       <article class="about-card">
@@ -1148,7 +1171,7 @@
   </main>
   </div>
 
-  <!-- ============ Aperçu de profil ============ -->
+  <!--  Aperçu de profil  -->
   <div class="profile-modal-backdrop" id="profileModalBackdrop">
     <div class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileModalName">
       <button type="button" class="profile-modal-close" id="profileModalClose" data-i18n-aria="modal_close" aria-label="Fermer">&times;</button>
@@ -1162,7 +1185,7 @@
   <div class="toast" id="appToast"></div>
 
 <script>
-  // ---------- Screen switching ----------
+  //  Screen switching 
   const navButtons = document.querySelectorAll('[data-screen]');
   const screens = document.querySelectorAll('.screen');
   function showScreen(name) {
@@ -1172,7 +1195,7 @@
   }
   navButtons.forEach(btn => btn.addEventListener('click', () => showScreen(btn.dataset.screen)));
 
-  // ---------- Pays (tous les pays du monde, autocomplétion) ----------
+  //  Pays (tous les pays du monde, autocomplétion) 
   const ISO_CODES = "AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW".split(' ');
   const regionNames = {};
   function regionName(lang, code) {
@@ -1193,11 +1216,11 @@
     return ['fr', 'en'].some(l => normText(regionName(l, code)).includes(q));
   }
 
-  // ---------- i18n (FR/EN) ----------
+  //  i18n (FR/EN) 
   window.currentAppLang = (function(){ try { return localStorage.getItem('sororit_app_lang') || 'fr'; } catch(e) { return 'fr'; } })();
   const APP_I18N = {
     fr: {
-      back_to_site: "← Retour au site",
+      back_to_site: "← Retour au site", footer_project: "SororIT, projet étudiant", footer_legal: "Mentions légales et confidentialité",
       post_detail_back: "← Retour",
       share_something: "Partager quelque chose",
       badge_community: "Communauté",
@@ -1456,7 +1479,7 @@
       nav_about: "À Propos",
     },
     en: {
-      back_to_site: "← Back to site",
+      back_to_site: "← Back to site", footer_project: "SororIT, a student project", footer_legal: "Legal notice and privacy",
       post_detail_back: "← Back",
       share_something: "Share something",
       badge_community: "Community",
@@ -1786,7 +1809,7 @@
     }
   };
 
-  // ---------- Profile: public / edit / activity ----------
+  //  Profile: public / edit / activity 
   function showProfileView(view) {
     ['Public', 'Edit', 'Activity', 'Event', 'Saved'].forEach(v => {
       document.getElementById('profile' + v).hidden = (v.toLowerCase() !== view);
@@ -1871,7 +1894,7 @@
   }
   document.getElementById('profileSearch').addEventListener('input', filterProfilePosts);
 
-  // ---------- Événements auxquels Sofia est inscrite ----------
+  //  Événements auxquels Sofia est inscrite 
   function registeredEvents() { return [...document.querySelectorAll('#eventsGrid .event-card[data-registered]')]; }
 
   function buildProfileEvents() {
@@ -1947,7 +1970,7 @@
     buildProfileEvents();
   });
 
-  // ---------- Enregistrer & repartager ----------
+  //  Enregistrer & repartager 
   const SAVE_SEL = { post: '#screen-accueil .home-post-card, #pubFeed .pub-post-card', job: '#screen-opportunites .job-card', event: '#eventsGrid .event-card' };
   const saved = new Set(), reposted = new Set();
   let profileTab = 'posts', savedTab = 'post', skills = ['Docker', 'Kubernetes', 'CI/CD', 'Linux', 'Git', 'Terraform'];
@@ -2066,7 +2089,7 @@
     });
   })();
 
-  // ---------- Profile settings (Mon Espace) ----------
+  //  Profile settings (Mon Espace) 
   (function () {
     const form = document.getElementById('settingsForm');
     if (!form) return;
@@ -2143,7 +2166,7 @@
   applyAppLang(window.currentAppLang);
   buildProfilePosts();
 
-  // ---------- Soutenir & Signaler ----------
+  //  Soutenir & Signaler 
   document.addEventListener('click', function (e) {
     const supportBtn = e.target.closest('.pub-support-btn');
     if (supportBtn) {
@@ -2162,7 +2185,7 @@
   });
 
 
-  // ---------- Publications: filter ----------
+  //  Publications: filter 
   (function () {
     const search = document.getElementById('pubSearch');
     const category = document.getElementById('pubCategory');
@@ -2185,7 +2208,7 @@
     category.addEventListener('change', filterPosts);
   })();
 
-  // ---------- Reply panel (Accueil + Publications) ----------
+  //  Reply panel (Accueil + Publications) 
   (function () {
     function buildReplyPanel(card) {
       const nameEl = card.querySelector('.pub-author-details .name, .home-author-details .name');
@@ -2249,7 +2272,7 @@
     });
   })();
 
-  // ---------- Post detail (page dédiée façon forum) ----------
+  //  Post detail (page dédiée façon forum) 
   (function () {
     let lastListScreen = 'accueil';
     function openPost(card, origin) {
@@ -2273,7 +2296,7 @@
     if (backBtn) backBtn.addEventListener('click', () => showScreen(lastListScreen));
   })();
 
-  // ---------- Profile preview modal ----------
+  //  Profile preview modal 
   (function () {
     const backdrop = document.getElementById('profileModalBackdrop');
     const avatarEl = document.getElementById('profileModalAvatar');
@@ -2317,7 +2340,7 @@
     });
   })();
 
-  // ---------- Opportunités: filter ----------
+  //  Opportunités: filter 
   (function () {
     const country = document.getElementById('jobCountry');
     const city = document.getElementById('jobCity');
@@ -2347,7 +2370,7 @@
     workMode.addEventListener('change', filterJobs);
   })();
 
-  // ---------- Événements: filter ----------
+  //  Événements: filter 
   (function () {
     const country = document.getElementById('evCountry');
     const city = document.getElementById('evCity');
@@ -2377,7 +2400,7 @@
     topic.addEventListener('change', filterEvents);
   })();
 
-  // ---------- Échanges: chat demo ----------
+  //  Échanges: chat demo 
   (function () {
     const input = document.getElementById('messageInput');
     const counter = document.getElementById('wordCounter');
@@ -2438,7 +2461,7 @@
     });
   })();
 
-  // ---------- Publier: live preview ----------
+  //  Publier: live preview 
   (function () {
     const chips = document.querySelectorAll('#chipsGrid .chip-btn');
     chips.forEach(btn => btn.addEventListener('click', () => {
@@ -2480,7 +2503,18 @@
       setTimeout(() => { btn.textContent = t.publishSubmit; btn.disabled = false; }, 1800);
     });
   })();
+
+  document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (e.key === 'F12' || (e.ctrlKey && ['u','U'].includes(e.key)) || (e.ctrlKey && e.shiftKey && ['i','I','j','J'].includes(e.key))) e.preventDefault();
+});
+
 </script>
 
+<footer class="legal-footer" style="text-align:center; padding:28px 16px; font-size:.85rem; opacity:.8;">
+  <span data-i18n="footer_project">SororIT, projet étudiant</span> ·
+  <a href="mentions-legales.html" style="color:inherit;" data-i18n="footer_legal">Mentions légales et confidentialité</a> ·
+  <a href="mailto:contacte.sororit@gmail.com" style="color:inherit;">contacte.sororit@gmail.com</a>
+</footer>
 </body>
 </html>

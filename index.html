@@ -3,10 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SororIT, Inspire Women</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet"><style>
+<title>SororIT</title>
+<link rel="stylesheet" href="poppins.css"><style>
   :root {
     --ink: #211a2c;
     --purple: #4b2e83;
@@ -50,7 +48,7 @@
   .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
   @media (max-width: 640px) { .wrap { padding: 0 20px; } }
 
-  /* ---------- Launch banner ---------- */
+  /*  Launch banner  */
   .launch-banner {
     background: var(--purple-deep); color: var(--paper);
     padding: 10px 20px; display: flex; align-items: center; justify-content: center; gap: 16px;
@@ -66,7 +64,7 @@
   }
   .launch-banner.hidden { display: none; }
 
-  /* ---------- Nav ---------- */
+  /*  Nav  */
   header.nav {
     position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40;
     background: color-mix(in srgb, var(--bg) 88%, transparent);
@@ -110,7 +108,7 @@
     .navlinks a:last-child { border-bottom: none; }
   }
 
-  /* ---------- Hero ---------- */
+  /*  Hero  */
   .hero { padding: 60px 0 40px; position: relative; }
   .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
@@ -150,7 +148,7 @@
   .lang-btn { font-family: inherit; font-size: 0.78rem; font-weight: 700; padding: 7px 12px; border: none; background: transparent; color: var(--muted); cursor: pointer; }
   .lang-btn.active { background: var(--purple-deep); color: var(--paper); }
 
-  /* ---------- Hero visual ---------- */
+  /*  Hero visual  */
   .hero-visual { display: flex; flex-direction: column; align-items: center; text-align: center; }
   
   .visual-frame { position: relative; width: 100%; max-width: 800px; margin-top: -200px; }
@@ -161,7 +159,7 @@
   @media (max-width: 880px) { .visual-frame { margin-top: 0; max-width: 100%; } }
   @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none !important; } }
 
-  /* ---------- Ticker ---------- */
+  /*  Ticker  */
   .ticker { border-top: 1px solid var(--lilac-line); border-bottom: 1px solid var(--lilac-line); background: var(--lilac); overflow: hidden; }
   .ticker-track { display: flex; gap: 48px; white-space: nowrap; padding: 14px 0; animation: scroll-x 26s linear infinite; width: max-content; }
   .ticker-track span { font-family: 'Fraunces', serif; font-style: italic; font-size: 1.05rem; color: var(--purple-deep); }
@@ -172,14 +170,14 @@
   .section-head h2 { font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(1.7rem, 3.2vw, 2.3rem); margin: 0 0 12px; letter-spacing: -0.01em; }
   .section-head p { color: var(--muted); line-height: 1.55; margin: 0; }
 
-  /* ---------- Mission ---------- */
+  /*  Mission  */
   .mission-block { max-width: 62ch; }
   .split-label { font-size: 0.82rem; color: var(--coral-deep); font-weight: 600; margin-bottom: 18px; }
   .mission-lead { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 500; line-height: 1.45; letter-spacing: -0.005em; margin: 0 0 20px; }
   .mission-block p { line-height: 1.65; color: var(--muted); margin: 0 0 18px; font-size: 1rem; }
   .mission-close { font-family: 'Fraunces', serif; font-style: italic; color: var(--purple-deep); font-size: 1.1rem; line-height: 1.5; }
 
-  /* ---------- Motivation ---------- */
+  /*  Motivation  */
   .motiv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 32px; margin-bottom: 44px; }
   @media (max-width: 700px) { .motiv-grid { grid-template-columns: 1fr; } }
   .motiv-card { padding-left: 20px; border-left: 2px solid var(--lilac-line); }
@@ -190,7 +188,7 @@
   .motiv-cta p { margin: 0; font-family: 'Fraunces', serif; font-size: 1.1rem; font-style: italic; color: var(--purple-deep); }
   .survey-notify-cta { max-width: 620px; margin: 28px auto 0; }
 
-  /* ---------- Problem / solution ---------- */
+  /*  Problem / solution  */
   .split { display: grid; grid-template-columns: 1fr 1fr; }
   @media (max-width: 780px) { .split { grid-template-columns: 1fr; } }
   .split-col { padding: 40px; }
@@ -203,7 +201,7 @@
   .split-col h3 { font-family: 'Fraunces', serif; font-weight: 500; font-size: 1.4rem; margin: 0 0 14px; }
   .split-col p { line-height: 1.6; color: var(--ink); margin: 0; }
 
-  /* ---------- Feed ---------- */
+  /*  Feed  */
   .feed-filter { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
   .filter-pill { font-size: 0.85rem; padding: 8px 16px; border-radius: 100px; border: 1.5px solid var(--lilac-line); background: transparent; color: var(--muted); cursor: pointer; font-family: inherit; }
   .filter-pill.active { background: var(--purple-deep); color: var(--paper); border-color: var(--purple-deep); }
@@ -240,7 +238,7 @@
   .comment-form button { font-family: inherit; font-size: 0.85rem; font-weight: 600; padding: 9px 16px; border-radius: 100px; background: var(--purple-deep); color: var(--paper); border: none; cursor: pointer; white-space: nowrap; }
   .comment-form button:hover { background: var(--purple); }
 
-  /* ---------- Design choices ---------- */
+  /*  Design choices  */
   .research-note { background: var(--lilac); border-radius: 18px; padding: 22px 26px; margin-bottom: 32px; font-size: 0.9rem; line-height: 1.6; color: var(--ink); }
   .research-note strong { color: var(--purple-deep); }
   .world-map-wrap { border-radius: 24px; overflow: hidden; }
@@ -258,19 +256,19 @@
   .choice-row .mark svg { width: 12px; height: 12px; }
   .choice-row p { margin: 0; font-size: 0.94rem; line-height: 1.4; }
 
-  /* ---------- Topics ---------- */
+  /*  Topics  */
   .topic-cloud { display: flex; flex-wrap: wrap; gap: 12px; }
   .topic-chip { font-size: 0.92rem; padding: 9px 18px; border-radius: 100px; background: var(--lilac); color: var(--purple-deep); }
   .topic-chip:nth-child(3n) { background: transparent; border: 1.5px solid var(--lilac-line); color: var(--ink); }
 
-  /* ---------- Closing CTA ---------- */
+  /*  Closing CTA  */
   .qr-panel { background: var(--purple-deep); color: var(--paper); border-radius: 28px; padding: 56px 44px; text-align: center; }
   .qr-panel h2 { font-family: 'Fraunces', serif; font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.1rem); margin: 0 0 14px; }
   .qr-panel p.tagline { font-style: italic; opacity: 0.85; line-height: 1.6; margin: 0 auto; font-family: 'Fraunces', serif; font-size: 1.05rem; }
 
   footer { padding: 40px 0 calc(40px + env(safe-area-inset-bottom, 0px)); text-align: center; color: var(--muted); font-size: 0.85rem; }
 
-  /* ---------- Modal shared ---------- */
+  /*  Modal shared  */
   .modal-backdrop { position: fixed; inset: 0; background: rgba(33,26,44,.55); backdrop-filter: blur(3px); display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
   .modal-backdrop.open { display: flex; }
   .modal-card { background: var(--paper); border-radius: 22px; padding: 32px; width: 100%; max-width: 480px; max-height: 88vh; overflow-y: auto; }
@@ -297,7 +295,7 @@
   .toast { position: fixed; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%) translateY(20px); background: var(--ink); color: var(--bg); padding: 12px 22px; border-radius: 100px; font-size: 0.88rem; opacity: 0; pointer-events: none; transition: all .25s ease; z-index: 110; max-width: 90vw; text-align: center; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-  /* ---------- Composer-specific ---------- */
+  /*  Composer-specific  */
   .identity-box { background: var(--lilac); border-radius: 14px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
   .identity-box .avatar { width: 30px; height: 30px; font-size: 0.85rem; }
   .identity-box .id-text { flex: 1; font-size: 0.85rem; }
@@ -320,7 +318,7 @@
   .tag-preview .post-tagpill { background: var(--lilac); }
 
   .btn .btn-ico { display: inline-block; vertical-align: -3px; margin-right: 8px; }
-  /* ---------- App preview ---------- */
+  /*  App preview  */
   .pv-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: start; }
   @media (max-width: 880px) { .pv-grid { grid-template-columns: 1fr; gap: 28px; } }
   .pv-tabs { display: flex; flex-direction: column; gap: 6px; }
@@ -398,7 +396,7 @@
   transform: translateY(-2px); /* Léger saut vers le haut */
   box-shadow: 0 6px 20px rgba(107, 33, 168, 0.45);
 }
-  /* ---------- FAQ ---------- */
+  /*  FAQ  */
   .faq-list { max-width: 760px; }
   .faq-item { border-bottom: 1px solid var(--lilac-line); }
   .faq-item:first-child { border-top: 1px solid var(--lilac-line); }
@@ -487,8 +485,20 @@ html {
     box-shadow: 0 10px 30px rgba(183, 155, 240, 0.35);
   }
   :root:not([data-theme="light"]) .btn-big-purple:hover { background-color: #d3bdf7; }
+:root[data-theme="dark"] .hero-illustration {
+  -webkit-mask-image: linear-gradient(to bottom, #000 90%, transparent 99%);
+  mask-image: linear-gradient(to bottom, #000 90%, transparent 99%);
 }
-/* ---------- Mobile pass ---------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-illustration {
+   -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 94%), linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+-webkit-mask-composite: source-in;
+mask-image: linear-gradient(to bottom, #000 78%, transparent 94%), linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+mask-composite: intersect; 
+  }
+}
+}
+/*  Mobile pass  */
 @media (max-width: 600px) {
   .modal-card { padding: 22px; border-radius: 18px; }
   .survey-card { padding: 22px; border-radius: 18px; }
@@ -498,6 +508,7 @@ html {
   .launch-banner { font-size: 0.82rem; padding: 10px 14px; }
   .btn-big-purple { padding: 16px 28px; font-size: 17px; }
 }
+
 </style>
 </head>
 <body>
@@ -512,8 +523,7 @@ html {
   <div class="nav-inner">
     <div class="brand-block">
       <div class="wordmark">Soror<span class="it">IT</span></div>
-      <span class="brand-tag" data-i18n="brand_tag">Inspire Women</span>
-    </div>
+     </div>
     <nav class="navlinks" id="navLinks">
       <a href="#problem" data-i18n="nav_about" onclick="closeMobileNav()">About</a>
       <a href="#app-section" data-i18n="nav_app" onclick="closeMobileNav()">The App</a>
@@ -857,7 +867,8 @@ html {
           <textarea name="q_commentaire" rows="3" placeholder="..." style="width:100%; font-family:inherit; font-size:0.94rem; padding:11px 14px; border-radius:12px; border:1.5px solid var(--lilac-line); background:var(--bg); color:var(--ink); resize:vertical;"></textarea>
         </fieldset>
 
-        <button type="submit" id="survey-submit-btn" class="modal-submit" data-i18n="op20">Send my answers</button>
+        <p class="legal-note" style="font-size:.8rem; opacity:.75; margin:10px 0 12px; line-height:1.5;"><span data-i18n="legal_survey">Tes réponses sont anonymes et servent seulement à construire SororIT.</span> <a href="mentions-legales.html" style="color:inherit;" data-i18n="legal_more">En savoir plus</a></p>
+      <button type="submit" id="survey-submit-btn" class="modal-submit" data-i18n="op20">Send my answers</button>
       </form>
       <p id="survey-status" style="display:none; text-align:center; color:#6b21a8; font-weight:600; margin-top:15px;">Thanks for your opinion! 💜</p>
     </div>
@@ -873,7 +884,6 @@ html {
     <div class="qr-panel">
       <h2 data-i18n="join_title">Ready to be part of it?</h2>
       <p class="tagline" data-i18n-html="join_tagline">Share without comparing.<br>Support without judging.<br>Grow together.</p>
-      <button class="btn btn-primary" data-i18n="join_btn" onclick="openComposer()">Post your first contribution</button>
     </div>
   </div>
 </section>
@@ -950,6 +960,7 @@ html {
       <div class="field"><label for="email" data-i18n="ln_email">Email</label><input type="email" id="email" name="email" data-i18n-placeholder="ln_email_ph" placeholder="you@example.com" required></div>
       <div class="field"><label for="message" data-i18n="ln_msg">Any suggestions to make it better?</label><textarea id="message" name="message" data-i18n-placeholder="ln_msg_ph" placeholder="Optional, features you'd love, things to avoid..."></textarea></div>
 
+      <p class="legal-note" style="font-size:.8rem; opacity:.75; margin:10px 0 12px; line-height:1.5;"><span data-i18n="legal_notify">Ton nom et ton e-mail servent uniquement à te prévenir du lancement de SororIT.</span> <a href="mentions-legales.html" style="color:inherit;" data-i18n="legal_more">En savoir plus</a></p>
       <button type="submit" id="submit-btn" class="modal-submit" data-i18n="ln_btn">Notify me</button>
     </form>
 
@@ -961,7 +972,6 @@ html {
 </div>
 
 <div class="toast" id="toast">Done</div>
-
 
 <script>
   const I18N = {
@@ -1107,7 +1117,6 @@ html {
       topic_mentorship: "Mentorship", topic_fields: "Tech fields", topic_projects: "Projects",
       join_title: "Ready to be part of it?",
       join_tagline: "Share without comparing.<br>Support without judging.<br>Grow together.",
-      join_btn: "Post your first contribution",
       composer_title: "Create a post", composer_sub: "Text, photo or video, share it your way.",
       identity_notyou: "Not you?",
       field_name_label: "Your name", name_ph: "e.g. Camille",
@@ -1130,6 +1139,7 @@ html {
       ln_title: "Get notified at launch", ln_sub: "We'll let you know the moment SororIT goes live.",
       ln_name: "Name", ln_name_ph: "Your name", ln_email: "Email", ln_email_ph: "you@example.com",
       ln_msg: "Any suggestions to make it better?", ln_msg_ph: "Optional, features you'd love, things to avoid...",
+      legal_notify: "Your name and email are only used to tell you when SororIT launches. They are stored with Google and deleted at the latest one year after you sign up.", legal_survey: "Your answers are anonymous and only used to build SororIT.", legal_more: "Learn more", footer_project: "SororIT", footer_legal: "Legal notice and privacy",
       ln_btn: "Notify me", ln_sending: "Sending...", ln_thanks: "Thanks! You're on the list.",
       ln_err: "An error occurred. Please try again.", ln_conn: "Connection error. Please try again.",
       reactions: ["Thanks","Great","Inspiring","Rooting for you"]
@@ -1276,7 +1286,6 @@ html {
       topic_mentorship: "Mentorat", topic_fields: "Domaines tech", topic_projects: "Projets",
       join_title: "Prête à en faire partie ?",
       join_tagline: "Partager sans comparer.<br>Soutenir sans juger.<br>Grandir ensemble.",
-      join_btn: "Publie ta première contribution",
       composer_title: "Créer une publication", composer_sub: "Texte, photo ou vidéo, partage à ta façon.",
       identity_notyou: "Pas toi ?",
       field_name_label: "Ton prénom", name_ph: "Ex. Camille",
@@ -1299,6 +1308,7 @@ html {
       ln_title: "Sois avertie dès le lancement", ln_sub: "On te préviendra dès que SororIT sera en ligne.",
       ln_name: "Prénom", ln_name_ph: "Ton prénom", ln_email: "Email", ln_email_ph: "toi@exemple.com",
       ln_msg: "Des suggestions pour l'améliorer ?", ln_msg_ph: "Facultatif : fonctionnalités que tu aimerais, choses à éviter...",
+      legal_notify: "Ton nom et ton e-mail servent uniquement à te prévenir du lancement de SororIT. Ils sont stockés chez Google et supprimés au plus tard un an après ton inscription.", legal_survey: "Tes réponses sont anonymes et servent seulement à construire SororIT.", legal_more: "En savoir plus", footer_project: "SororIT", footer_legal: "Mentions légales et confidentialité",
       ln_btn: "Me prévenir", ln_sending: "Envoi...", ln_thanks: "Merci ! Tu es sur la liste.",
       ln_err: "Une erreur est survenue. Merci de réessayer.", ln_conn: "Erreur de connexion. Merci de réessayer.",
       reactions: ["Merci","Bravo","Inspirant","Je t'encourage"]
@@ -1350,7 +1360,7 @@ html {
   const colorFor = id => palette[Math.abs([...id].reduce((a,c)=>a+c.charCodeAt(0),0)) % palette.length];
   const escapeHtml = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-  // ---------- Identity ----------
+  //  Identity 
   function refreshIdentityUI() {
     const known = document.getElementById('identityKnown');
     const fields = document.getElementById('identityFields');
@@ -1373,7 +1383,7 @@ html {
   }
   function editIdentity() { currentUser = null; refreshIdentityUI(); }
 
-  // ---------- Post type tabs ----------
+  //  Post type tabs 
   function setPostType(type) {
     currentPostType = type;
     document.querySelectorAll('.type-tab').forEach(t => t.classList.toggle('active', t.dataset.type === type));
@@ -1405,7 +1415,7 @@ html {
     document.getElementById('tagPreview').innerHTML = tags.map(t => `<span class="post-tagpill">#${escapeHtml(t)}</span>`).join('');
   }
 
-  // ---------- Composer open/close ----------
+  //  Composer open/close 
   function openComposer() {
     refreshIdentityUI();
     setPostType('text');
@@ -1435,9 +1445,9 @@ html {
     showToast(I18N[currentLang].toast_post);
   }
 
-  // ---------- Launch notify form ----------
+  //  Launch notify form 
  
-// --------- Launch notify form ---------
+//  Launch notify form 
 
 function openLaunchForm() {
   const modal = document.getElementById('launchModal');
@@ -1458,7 +1468,7 @@ function dismissBanner() {
   if (banner) banner.style.display = 'none';
 }
 
-  // ---------- App preview ----------
+  //  App preview 
   (function () {
     const tabs = Array.from(document.querySelectorAll('.pv-tab'));
     const panels = Array.from(document.querySelectorAll('.pv-panel'));
@@ -1501,8 +1511,8 @@ function dismissBanner() {
 
   try {
     const saved = localStorage.getItem('sororit_lang');
-    if (saved === 'fr') { setLang('fr'); }
-  } catch(e) {}
+    if (saved === 'en') { setLang('en'); } else { setLang('fr'); }
+  } catch(e) { setLang('fr'); }
 
   // Inscription -> Google Sheets + mail de confirmation (Apps Script)
   const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwPF4LwSj88evCtEWlRbQIcFt7S_k9uySmX2ev1vBNE4CZQXtM52oT5sgZV0dww2a2w/exec';
@@ -1588,7 +1598,18 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
 });
+
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (e.key === 'F12' || (e.ctrlKey && ['u','U'].includes(e.key)) || (e.ctrlKey && e.shiftKey && ['i','I','j','J'].includes(e.key))) e.preventDefault();
+});
+
 </script>
 
+<footer class="legal-footer" style="text-align:center; padding:28px 16px; font-size:.85rem; opacity:.8;">
+  <span data-i18n="footer_project">SororIT</span> ·
+  <a href="mentions-legales.html" style="color:inherit;" data-i18n="footer_legal">Mentions légales et confidentialité</a> ·
+  <a href="mailto:sororit.contact@gmail.com" style="color:inherit;">sororit.contact@gmail.com</a>
+</footer>
 </body>
 </html>
